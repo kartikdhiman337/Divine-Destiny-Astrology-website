@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Divine Destiny | Expert Astrology Consultation</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="loader">
+        <div class="spinner">
+            <i class="fa-solid fa-moon"></i>
+            <i class="fa-solid fa-star"></i>
+        </div>
+    </div>
+
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-sun fa-spin-pulse" style="color: var(--gold);"></i> Divine Destiny
+            </a>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <a href="#booking" class="btn btn-primary nav-btn">Consult Now</a>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div id="particles-js"></div>
+        <div class="floating-zodiacs">
+            <span class="zodiac" style="top: 15%; left: 10%;">♈</span>
+            <span class="zodiac" style="top: 25%; left: 85%;">♉</span>
+            <span class="zodiac" style="top: 70%; left: 15%;">♊</span>
+            <span class="zodiac" style="top: 80%; left: 80%;">♋</span>
+            <span class="zodiac" style="top: 50%; left: 5%;">♌</span>
+            <span class="zodiac" style="top: 40%; left: 90%;">♍</span>
+        </div>
+        
+        <div class="container hero-content text-center">
+            <h1 class="reveal-text">Unlock Your Destiny With Expert Astrology Guidance</h1>
+            <p class="reveal-text delay-1">Discover profound insights about your love life, career, and future through ancient Vedic astrology. Let the stars guide your path to happiness.</p>
+            <div class="hero-buttons reveal-text delay-2">
+                <button class="btn btn-gold glow-effect" onclick="openWhatsApp('I want to book an astrology consultation.')">Book Consultation</button>
+                <a href="#services" class="btn btn-outline">Explore Services</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section-padding">
+        <div class="container about-grid">
+            <div class="about-image reveal">
+                <img src="https://images.unsplash.com/photo-1517457211115-4fa740262174?q=80&w=800&auto=format&fit=crop" alt="Expert Astrologer" loading="lazy">
+                <div class="experience-badge">
+                    <span class="years">20+</span>
+                    <span class="text">Years<br>Experience</span>
+                </div>
+            </div>
+            <div class="about-text reveal">
+                <span class="subtitle">About Your Guide</span>
+                <h2>Meet Guruji, Renowned Vedic Astrologer</h2>
+                <p>With over two decades of profound experience in Vedic Astrology, Palmistry, and Vastu Shastra, Guruji has transformed the lives of thousands globally.</p>
+                <ul class="expertise-list">
+                    <li><i class="fa-solid fa-star"></i> Vedic Astrology & Horoscope Reading</li>
+                    <li><i class="fa-solid fa-star"></i> Love & Relationship Counseling</li>
+                    <li><i class="fa-solid fa-star"></i> Career & Wealth Predictions</li>
+                </ul>
+                <p class="bio">"My mission is to illuminate your life's path by decoding the cosmic language of the stars. Every problem has a celestial solution."</p>
+                <img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Signature_of_John_Hancock.svg" alt="Signature" class="signature" style="filter: invert(1); width: 150px; opacity: 0.7;">
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section-padding bg-darker">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <span class="subtitle">Our Expertise</span>
+                <h2>Astrology Services</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal">
+                    <div class="icon-wrapper"><i class="fa-solid fa-heart"></i></div>
+                    <h3>Love Problem Solution</h3>
+                    <p>Resolve misunderstandings, get your ex back, and bring harmony to your romantic life through powerful astrological remedies.</p>
+                    <button class="btn btn-text" onclick="openWhatsApp('I need help with a Love Problem.')">Consult Now <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+                <div class="service-card reveal delay-1">
+                    <div class="icon-wrapper"><i class="fa-solid fa-ring"></i></div>
+                    <h3>Marriage Consultation</h3>
+                    <p>Kundali matching, delay in marriage solutions, and guidance for a prosperous and happy married life.</p>
+                    <button class="btn btn-text" onclick="openWhatsApp('I need Marriage Consultation.')">Consult Now <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+                <div class="service-card reveal delay-2">
+                    <div class="icon-wrapper"><i class="fa-solid fa-briefcase"></i></div>
+                    <h3>Career Guidance</h3>
+                    <p>Overcome career obstacles, choose the right profession, and unlock opportunities for promotion and success.</p>
+                    <button class="btn btn-text" onclick="openWhatsApp('I need Career Guidance.')">Consult Now <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+                <div class="service-card reveal">
+                    <div class="icon-wrapper"><i class="fa-solid fa-chart-line"></i></div>
+                    <h3>Business Astrology</h3>
+                    <p>Strategic astrological advice for business growth, partnerships, and overcoming financial losses.</p>
+                    <button class="btn btn-text" onclick="openWhatsApp('I need Business Astrology advice.')">Consult Now <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+                <div class="service-card reveal delay-1">
+                    <div class="icon-wrapper"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Black Magic Removal</h3>
+                    <p>Protect yourself and your family from negative energies, evil eyes, and dark magic with potent spiritual rituals.</p>
+                    <button class="btn btn-text" onclick="openWhatsApp('I need help with Negative Energy/Black Magic Removal.')">Consult Now <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+                <div class="service-card reveal delay-2">
+                    <div class="icon-wrapper"><i class="fa-solid fa-eye"></i></div>
+                    <h3>Vashikaran Specialist</h3>
+                    <p>Positive vashikaran mantras to attract love, control situations favorably, and resolve family disputes peacefully.</p>
+                    <button class="btn btn-text" onclick="openWhatsApp('I am inquiring about Vashikaran services.')">Consult Now <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-choose-us" class="section-padding">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item reveal">
+                    <div class="feature-icon"><i class="fa-solid fa-user-lock"></i></div>
+                    <h4>100% Confidential</h4>
+                    <p>Your privacy is our priority. All sessions are strictly private.</p>
+                </div>
+                <div class="feature-item reveal delay-1">
+                    <div class="feature-icon"><i class="fa-solid fa-users"></i></div>
+                    <h4>Trusted by Thousands</h4>
+                    <p>Over 10,000+ satisfied clients across the globe.</p>
+                </div>
+                <div class="feature-item reveal delay-2">
+                    <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <h4>Instant Solution</h4>
+                    <p>Get immediate remedies and accurate predictions.</p>
+                </div>
+                <div class="feature-item reveal delay-3">
+                    <div class="feature-icon"><i class="fa-solid fa-headset"></i></div>
+                    <h4>24/7 Support</h4>
+                    <p>We are available round the clock to assist you.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="section-padding bg-darker">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <span class="subtitle">Success Stories</span>
+                <h2>Client Reviews</h2>
+            </div>
+            
+            <div class="testimonial-carousel reveal">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-slide">
+                        <div class="client-photo">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=200&auto=format&fit=crop" alt="Client 1" loading="lazy">
+                        </div>
+                        <p class="review-text">"I was facing severe issues in my marriage. After consulting Guruji and following his remedies, things have completely changed. I am so grateful!"</p>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <h4 class="client-name">- Priya Sharma</h4>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="client-photo">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop" alt="Client 2" loading="lazy">
+                        </div>
+                        <p class="review-text">"Accurate predictions! He guided me perfectly regarding my career switch. Within 3 months of his remedies, I got my dream job."</p>
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <h4 class="client-name">- Rahul Verma</h4>
+                    </div>
+                </div>
+                <div class="carousel-dots" id="carouselDots"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="section-padding">
+        <div class="container booking-container reveal">
+            <div class="booking-content">
+                <h2>Take The First Step Towards A Better Future</h2>
+                <p>Fill out the form below, and our team will connect you with the Astrologer instantly via WhatsApp.</p>
+                
+                <form id="consultationForm" class="booking-form">
+                    <div class="form-group">
+                        <input type="text" id="userName" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="userPhone" placeholder="Phone Number" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="problemType" required>
+                            <option value="" disabled selected>Select Your Problem</option>
+                            <option value="Love/Marriage">Love / Marriage Issue</option>
+                            <option value="Career/Business">Career / Business</option>
+                            <option value="Health/Wealth">Health / Wealth</option>
+                            <option value="Other">Other Issues</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="userMessage" rows="4" placeholder="Briefly describe your problem..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-gold btn-full glow-effect">Submit & Connect on WhatsApp <i class="fa-brands fa-whatsapp"></i></button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section id="cta" class="section-padding cta-banner text-center reveal">
+        <div class="container">
+            <h2>Talk To Astrologer Now</h2>
+            <p>Don't let confusion hold you back. Get instant clarity and solutions.</p>
+            <button class="btn btn-gold glow-effect" onclick="openWhatsApp('Hello, I want to talk to the astrologer right now.')">
+                <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+            </button>
+        </div>
+    </section>
+
+    <section id="faq" class="section-padding bg-darker">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <span class="subtitle">Queries Answered</span>
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            
+            <div class="faq-container reveal">
+                <div class="faq-item">
+                    <button class="faq-question">How does astrology consultation work? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>Once you book a consultation, we analyze your birth details (date, time, and place of birth). Our astrologer will then connect with you via call or WhatsApp to discuss your horoscope and provide customized remedies.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Is my information confidential? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>Yes, absolutely. We maintain a strict privacy policy. Your personal details, birth charts, and the problems you discuss are kept 100% confidential and secure.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">How soon will I get results? <i class="fa-solid fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>Results vary depending on the severity of the planetary doshas and how dedicatedly you follow the prescribed remedies. Many clients report seeing positive shifts within a few weeks.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="#" class="logo">
+                    <i class="fa-solid fa-sun" style="color: var(--gold);"></i> Divine Destiny
+                </a>
+                <p>Guiding you towards light and prosperity with authentic Vedic astrology solutions.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Our Services</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact Details</h3>
+                <ul>
+                    <li><i class="fa-solid fa-phone"></i> +91 98765 43210</li>
+                    <li><i class="fa-brands fa-whatsapp"></i> +91 98765 43210</li>
+                    <li><i class="fa-solid fa-envelope"></i> help@divinedestiny.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Divine Destiny Astrology. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <button id="backToTop" title="Go to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
